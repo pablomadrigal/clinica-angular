@@ -71,21 +71,25 @@ BODY = f"""
     <span class="section-eyebrow">Accesos directos</span>
     <h2>Especialidades destacadas</h2>
     <div class="card-grid">
+      <a class="service-card" href="/especialidades/podologia/" data-animate>
+        <img src="/assets/img/podologia-card.svg" alt="Valoración podológica clínica en consultorio" loading="lazy">
+        <div class="card-body"><h3>Podología</h3><p>Diagnóstico confirmado antes que tratamiento.</p></div>
+      </a>
       <a class="service-card" href="/pie-diabetico/" data-animate>
         <img src="/assets/img/pie-diabetico-card.svg" alt="Valoración de pie diabético en consultorio" loading="lazy">
         <div class="card-body"><h3>Clínica de Pie Diabético</h3><p>Prevención activa, no solo curación reactiva.</p></div>
+      </a>
+      <a class="service-card" href="/biomecanica-plantillas/" data-animate>
+        <img src="/assets/img/biomecanica-card.svg" alt="Estudio biomecánico de la marcha" loading="lazy">
+        <div class="card-body"><h3>Biomecánica</h3><p>Estudio de la marcha y plantillas a la medida de tu pisada.</p></div>
       </a>
       <a class="service-card" href="/heridas-cronicas/" data-animate>
         <img src="/assets/img/heridas-card.svg" alt="Curación avanzada de heridas crónicas" loading="lazy">
         <div class="card-body"><h3>Tratamiento Avanzado de Heridas</h3><p>Encontramos la causa antes de elegir el apósito.</p></div>
       </a>
-      <a class="service-card" href="/k-laser-cube-4/" data-animate>
-        <img src="/assets/img/klaser-card.svg" alt="Aplicación de K-Laser CUBE 4" loading="lazy">
-        <div class="card-body"><h3>K-Laser CUBE 4</h3><p>Tecnología con evidencia explicada, sin exageración.</p></div>
-      </a>
-      <a class="service-card" href="/hongos-unas-onicomicosis/" data-animate>
-        <img src="/assets/img/onicomicosis-card.svg" alt="Valoración de hongos en las uñas" loading="lazy">
-        <div class="card-body"><h3>Hongos en las uñas</h3><p>Diagnóstico confirmado antes que tratamiento.</p></div>
+      <a class="service-card" href="/fisioterapia/" data-animate>
+        <img src="/assets/img/fisioterapia-card.svg" alt="Sesión de fisioterapia especializada" loading="lazy">
+        <div class="card-body"><h3>Fisioterapia</h3><p>Rehabilitación con objetivos medibles, no sesiones genéricas.</p></div>
       </a>
     </div>
   </div>
