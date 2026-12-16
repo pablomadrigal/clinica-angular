@@ -38,7 +38,7 @@ def header(active_path=""):
 <header class="site-header">
   <div class="container header-inner">
     <a class="logo" href="/">Clínica <span>Angular</span></a>
-    <nav class="main-nav" aria-label="Navegación principal">
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
       <ul>{links}</ul>
     </nav>
     <div class="header-cta">
@@ -46,7 +46,7 @@ def header(active_path=""):
       <a class="btn btn-whatsapp" href="{wa_link('Hola, quisiera agendar una cita en Clínica Angular.')}" target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn btn-primary" href="/contactenos/">Agendar cita</a>
     </div>
-    <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú">☰</button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span class="nav-toggle-icon" aria-hidden="true"></span></button>
   </div>
 </header>
 """

@@ -29,12 +29,12 @@ BODY = f"""
 <section class="bg-alt">
   <div class="container">
     <form id="booking-form" novalidate aria-label="Formulario de reserva de cita" data-animate>
-      <ol id="booking-steps" style="list-style:none; padding:0; display:flex; gap:.6rem; flex-wrap:wrap; margin-bottom:2rem;">
-        <li class="step-pill" data-step="1">1. Servicio</li>
-        <li class="step-pill" data-step="2">2. Profesional</li>
-        <li class="step-pill" data-step="3">3. Sede</li>
-        <li class="step-pill" data-step="4">4. Fecha y hora</li>
-        <li class="step-pill" data-step="5">5. Tus datos</li>
+      <ol id="booking-steps" class="booking-steps" aria-label="Pasos para agendar">
+        <li class="step-pill" data-step="1"><span class="step-num" aria-hidden="true">1</span><span class="step-label"><span class="visually-hidden">Paso 1: </span>Servicio</span></li>
+        <li class="step-pill" data-step="2"><span class="step-num" aria-hidden="true">2</span><span class="step-label"><span class="visually-hidden">Paso 2: </span>Profesional</span></li>
+        <li class="step-pill" data-step="3"><span class="step-num" aria-hidden="true">3</span><span class="step-label"><span class="visually-hidden">Paso 3: </span>Sede</span></li>
+        <li class="step-pill" data-step="4"><span class="step-num" aria-hidden="true">4</span><span class="step-label"><span class="visually-hidden">Paso 4: </span>Fecha y hora</span></li>
+        <li class="step-pill" data-step="5"><span class="step-num" aria-hidden="true">5</span><span class="step-label"><span class="visually-hidden">Paso 5: </span>Tus datos</span></li>
       </ol>
 
       <div class="booking-panel" data-panel="1">
@@ -134,8 +134,8 @@ BODY = f"""
           <textarea id="mensaje" name="mensaje" maxlength="500" rows="4"></textarea>
         </div>
         <div class="form-field">
-          <label style="display:flex; gap:.6rem; font-weight:400; align-items:flex-start;">
-            <input type="checkbox" id="consentimiento" name="consentimiento" required style="width:auto; margin-top:.3rem;">
+          <label class="checkbox-label">
+            <input type="checkbox" id="consentimiento" name="consentimiento" required>
             <span>Acepto la <a href="/politica-de-privacidad/" target="_blank">Política de Privacidad</a> y el tratamiento de mis datos personales para gestionar esta cita.</span>
           </label>
           <p class="error" role="alert">Debés aceptar la política de privacidad para continuar.</p>
@@ -178,7 +178,7 @@ BODY = f"""
       <p><strong>Accesibilidad:</strong> instalaciones conformes a la Ley 7600, rampa de acceso y servicio sanitario adaptado. Parqueo para 8 vehículos.</p>
     </div>
     <div class="reveal-media">
-      <iframe title="Mapa de ubicación de Clínica Angular" src="https://www.google.com/maps?q=Guadalupe,+San+Jos%C3%A9,+Costa+Rica&output=embed" width="100%" height="360" style="border:0; border-radius:18px;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe title="Mapa de ubicación de Clínica Angular" src="https://www.google.com/maps?q=Guadalupe,+San+Jos%C3%A9,+Costa+Rica&output=embed" width="600" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 </section>

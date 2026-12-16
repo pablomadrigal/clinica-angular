@@ -95,9 +95,9 @@ BODY = f"""
   <div class="container">
     <h2>Por qué Clínica Angular</h2>
     <div class="stat-grid">
-      <div data-animate><div class="stat-num"><span data-count="11">0</span>+ años</div><p>de trayectoria clínica continua.</p></div>
-      <div data-animate><div class="stat-num"><span data-count="400">0</span> m²</div><p>de instalaciones propias, accesibles (Ley 7600) y con bioseguridad estricta.</p></div>
-      <div data-animate><div class="stat-num"><span data-count="5">0</span> disciplinas</div><p>bajo un mismo techo: podología, heridas, fisioterapia, psicología, medicina general.</p></div>
+      <div data-animate><div class="stat-num"><span data-count="11">11</span>+ años</div><p>de trayectoria clínica continua.</p></div>
+      <div data-animate><div class="stat-num"><span data-count="400">400</span> m²</div><p>de instalaciones propias, accesibles (Ley 7600) y con bioseguridad estricta.</p></div>
+      <div data-animate><div class="stat-num"><span data-count="5">5</span> disciplinas</div><p>bajo un mismo techo: podología, heridas, fisioterapia, psicología, medicina general.</p></div>
       <div data-animate><div class="stat-num">50–70</div><p>consultas especializadas atendidas por semana.</p></div>
     </div>
   </div>

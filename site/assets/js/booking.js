@@ -5,12 +5,34 @@
   var panels = form.querySelectorAll(".booking-panel");
   var pills = form.querySelectorAll(".step-pill");
 
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function markStep(step) {
+    pills.forEach(function (pill) {
+      var current = pill.getAttribute("data-step") === String(step);
+      pill.classList.toggle("active", current);
+      if (current) pill.setAttribute("aria-current", "step");
+      else pill.removeAttribute("aria-current");
+    });
+  }
+
   function showPanel(step) {
     panels.forEach(function (p) { p.hidden = p.getAttribute("data-panel") !== String(step); });
-    pills.forEach(function (pill) { pill.classList.toggle("active", pill.getAttribute("data-step") === String(step)); });
-    var target = form.querySelector('[data-panel="' + step + '"]');
-    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    markStep(step);
+    // Lleva a la vista el inicio del formulario (pasos + panel), no solo el panel,
+    // para que en teléfono se vea en qué paso va la persona.
+    var anchor = form.querySelector("#booking-steps") || form;
+    if (step === "confirmacion") anchor = form.querySelector('[data-panel="confirmacion"]') || anchor;
+    anchor.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+    // Foco al panel (no a un campo) para lectores de pantalla, sin abrir el teclado en el teléfono.
+    var panel = form.querySelector('[data-panel="' + step + '"]');
+    if (panel) {
+      panel.setAttribute("tabindex", "-1");
+      panel.focus({ preventScroll: true });
+    }
   }
+
+  markStep(1);
 
   form.querySelectorAll("[data-next]").forEach(function (btn) {
     btn.addEventListener("click", function () {

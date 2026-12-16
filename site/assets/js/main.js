@@ -2,26 +2,65 @@
    CLÍNICA ANGULAR — Interacciones + parallax (GSAP / ScrollTrigger)
    Animaciones MUY sutiles, deshabilitadas si el usuario prefiere
    movimiento reducido (WCAG 2.2 — 2.3.3 Animación por interacción).
+   Si GSAP no carga (sin conexión, bloqueador), el sitio se ve completo:
+   el contenido nunca depende de la animación.
    =================================================================== */
 
 document.addEventListener("DOMContentLoaded", function () {
+  initMobileNav();
+  initMotion();
+});
+
+/* ---------- Menú móvil ---------- */
+function initMobileNav() {
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.querySelector(".main-nav");
-  if (toggle && nav) {
-    toggle.addEventListener("click", function () {
-      var open = nav.classList.toggle("nav-open");
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    });
+  if (!toggle || !nav) return;
+
+  var desktop = window.matchMedia("(min-width: 80rem)");
+  var backdrop = document.createElement("div");
+  backdrop.className = "nav-backdrop";
+  backdrop.setAttribute("aria-hidden", "true");
+  document.body.appendChild(backdrop);
+
+  function setOpen(open, returnFocus) {
+    nav.classList.toggle("nav-open", open);
+    backdrop.classList.toggle("is-visible", open);
+    document.body.classList.toggle("nav-is-open", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    if (open) {
+      var first = nav.querySelector("a");
+      if (first) first.focus({ preventScroll: true });
+    } else if (returnFocus) {
+      toggle.focus();
+    }
   }
 
-  var prefersReducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-  ).matches;
+  toggle.addEventListener("click", function () {
+    setOpen(!nav.classList.contains("nav-open"), false);
+  });
+  backdrop.addEventListener("click", function () { setOpen(false, false); });
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) setOpen(false, false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("nav-open")) setOpen(false, true);
+  });
+  // Al pasar a escritorio (o rotar la tablet) el panel móvil se cierra solo.
+  var onChange = function (e) { if (e.matches) setOpen(false, false); };
+  if (desktop.addEventListener) desktop.addEventListener("change", onChange);
+  else if (desktop.addListener) desktop.addListener(onChange);
+}
 
-  if (prefersReducedMotion || typeof gsap === "undefined") {
+/* ---------- Animaciones ---------- */
+function initMotion() {
+  var prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (prefersReducedMotion || typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") {
     return;
   }
 
+  document.documentElement.classList.add("motion-ok");
   gsap.registerPlugin(ScrollTrigger);
 
   var heroImg = document.querySelector(".hero-media img");
@@ -58,9 +97,13 @@ document.addEventListener("DOMContentLoaded", function () {
     );
   });
 
+  // El HTML ya trae la cifra final; solo se anima de 0 a esa cifra si la
+  // animación está disponible.
   document.querySelectorAll("[data-count]").forEach(function (el) {
     var target = parseFloat(el.getAttribute("data-count"));
+    if (isNaN(target)) return;
     var counter = { val: 0 };
+    el.textContent = "0";
     ScrollTrigger.create({
       trigger: el,
       start: "top 90%",
@@ -75,4 +118,4 @@ document.addEventListener("DOMContentLoaded", function () {
       },
     });
   });
-});
+}
