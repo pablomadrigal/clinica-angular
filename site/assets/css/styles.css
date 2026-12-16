@@ -524,3 +524,79 @@ table.ref-table th, table.ref-table td{ text-align: left; padding: .6rem .8rem; 
 .form-field .checkbox-label{ display: flex; gap: .7rem; align-items: flex-start; font-weight: 400; cursor: pointer; }
 .form-field .checkbox-label input{ margin-top: .2rem; }
 .booking-panel:focus{ outline: none; }
+
+/* ---------- Blog / Centro de Conocimiento ---------- */
+.blog-filter{ display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+.blog-filter a{
+  display: inline-block; padding: .45rem 1rem; border-radius: 999px; font-size: .92rem; font-weight: 600;
+  text-decoration: none; color: var(--color-primary-dark); background: #fff; border: 1px solid var(--color-border);
+}
+.blog-filter a:hover{ border-color: var(--color-primary); }
+.blog-filter a[aria-current="page"]{ background: var(--color-primary); border-color: var(--color-primary); color: #fff; }
+.post-card .post-meta{ font-size: .82rem; color: var(--color-text-soft); margin-bottom: .5rem; }
+.post-card .post-cat{ color: #B45F06; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+
+.article-header{ max-width: 52rem; padding-block: 1.25rem 1rem; }
+.article-header .section-eyebrow{ text-decoration: none; }
+.article-header h1{ font-size: clamp(1.85rem, 1.3rem + 2.6vw, 3rem); margin-bottom: .8rem; }
+.article-header .lead{ font-size: clamp(1.05rem, .98rem + .5vw, 1.25rem); color: var(--color-text-muted); font-style: italic; }
+.article-byline{ margin: 1.25rem 0 .3rem; font-size: .95rem; color: var(--color-text-muted); }
+.article-byline a{ color: var(--color-primary-dark); text-decoration: none; }
+.article-meta{ font-size: .88rem; color: var(--color-text-soft); }
+.article-cover{ width: 100%; height: auto; border-radius: var(--radius-md); margin-top: 1.5rem; box-shadow: var(--shadow-sm); }
+
+.article-body{ max-width: 52rem; padding-bottom: var(--section-space); }
+.article-body p, .article-body li{ max-width: none; }
+.article-body h2{ font-size: clamp(1.45rem, 1.15rem + 1.3vw, 2rem); margin-top: 2.5rem; }
+.article-body h3{ font-size: clamp(1.15rem, 1.02rem + .6vw, 1.4rem); margin-top: 1.8rem; }
+.article-body ul, .article-body ol{ padding-left: 1.3rem; margin: 0 0 1.2rem; }
+.article-body li{ margin-bottom: .55rem; }
+.article-body sup{ font-size: .7em; line-height: 0; color: var(--color-primary); font-weight: 600; }
+.article-body a:not(.btn){ color: var(--color-primary); }
+
+.table-wrap{ overflow-x: auto; margin: 1.5rem 0 .6rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: #fff; }
+.article-table{ width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 34rem; }
+.article-table caption{ caption-side: top; text-align: left; font-weight: 700; padding: .9rem 1rem .6rem; color: var(--color-primary-dark); }
+.article-table th, .article-table td{ text-align: left; vertical-align: top; padding: .7rem 1rem; border-top: 1px solid var(--color-border); }
+.article-table thead th{ background: var(--color-bg-alt); font-size: .82rem; text-transform: uppercase; letter-spacing: .03em; }
+.article-table tbody th{ font-weight: 700; color: var(--color-text); }
+.article-table .evidence-badge{ font-size: .72rem; white-space: nowrap; }
+.table-note{ font-size: .82rem; color: var(--color-text-soft); }
+
+.article-figure{ margin: 1.75rem 0; }
+.article-figure img{ width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--color-border); }
+.article-figure figcaption{ font-size: .88rem; color: var(--color-text-muted); margin-top: .6rem; }
+
+.article-body .callout ul{ margin: .7rem 0 0; }
+.article-body .callout li:last-child{ margin-bottom: 0; }
+.article-body .clinic-box{ border-left-color: var(--color-primary); }
+.article-body .clinic-box p{ margin-top: .6rem; }
+.article-body .alarm-box{ border-left-color: var(--color-error); background: #FCEEEE; }
+.article-body .alarm-box strong{ color: var(--color-error); }
+.article-body .faq-list{ margin-bottom: 1rem; }
+.recs li::marker{ color: var(--color-primary); font-weight: 700; }
+
+.article-cta{
+  background: var(--color-primary-dark); color: #fff; border-radius: var(--radius-md);
+  padding: 1.5rem 1.4rem; margin: 2.25rem 0;
+}
+.article-cta h2{ color: #fff; margin-top: 0; font-size: clamp(1.3rem, 1.1rem + 1vw, 1.7rem); }
+.article-cta p{ color: #EDE3F7; }
+.article-cta .btn-outline{ color: #fff; border-color: rgba(255,255,255,.6); }
+.article-cta .cta-foot{ font-size: .82rem; color: #CDB9E3; margin: 1rem 0 0; }
+@media (min-width: 48rem){ .article-cta{ padding: 2rem 2.25rem; } }
+
+.refs{ font-size: .86rem; color: var(--color-text-muted); }
+.refs li{ word-break: break-word; }
+.article-disclaimer{ font-size: .85rem; color: var(--color-text-soft); margin-top: 2rem; border-top: 1px solid var(--color-border); padding-top: 1rem; }
+.post-grid{ grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+@media (min-width: 64rem){ .post-grid{ grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 40rem){
+  .article-table{ min-width: 0; }
+  .article-table thead{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+  .article-table tr{ display: block; border-top: 1px solid var(--color-border); padding: .8rem 1rem; }
+  .article-table th, .article-table td{ display: block; border: 0; padding: .2rem 0; }
+  .article-table tbody th{ font-size: 1rem; margin-bottom: .25rem; }
+  .article-table td[data-label]::before{ content: attr(data-label) ": "; font-weight: 700; color: var(--color-text-soft); font-size: .78rem; text-transform: uppercase; letter-spacing: .03em; }
+  .article-table td[data-label="Qué podemos afirmar"]::before{ content: none; }
+}

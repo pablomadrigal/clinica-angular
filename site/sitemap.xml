@@ -2,172 +2,192 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://angular.cr/baropodometro/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/biomecanica-plantillas/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://angular.cr/blog/categoria/pie-diabetico/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://angular.cr/blog/categoria/podologia/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://angular.cr/blog/hongos-unas-dermatoscopia-laboratorio/</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/blog/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://angular.cr/blog/plantillas-pie-diabetico-previenen-ulceras/</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/callos-y-durezas/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/centrifuga-prp/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/contactenos/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://angular.cr/deformidades-dedos-pies/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/desbridamiento-ultrasonico/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/especialidades/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/especialidades/podologia/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/fascitis-plantar/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/fisioterapia/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/heridas-cronicas/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://angular.cr/hongos-unas-onicomicosis/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://angular.cr/instalaciones/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/k-laser-cube-4/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/medicina-general/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/nuestra-clinica/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/nuestros-especialistas/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/ozonoterapia-heridas/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/pie-diabetico/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://angular.cr/pie-geriatrico/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/pie-pediatrico/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/pies-secos-sudoracion-mal-olor/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/politica-de-privacidad/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/psicologia-clinica/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/sobre-el-dr-madrigal/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/tecnologias/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/terminos/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/tienda/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/traumatismo-de-unas/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/una-encarnada/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://angular.cr/verruga-plantar-vph/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
