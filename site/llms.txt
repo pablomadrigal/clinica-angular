@@ -50,8 +50,14 @@ Contacto: +(506) 2253-8303 · WhatsApp +(506) 8305-6444 · info@angular.cr
 - https://angular.cr/nuestros-especialistas/
 - https://angular.cr/sobre-el-dr-madrigal/
 
-## Contenido y legal
+## Blog (Centro de Conocimiento)
+- https://angular.cr/blog/categoria/pie-diabetico/
+- https://angular.cr/blog/categoria/podologia/
+- https://angular.cr/blog/hongos-unas-dermatoscopia-laboratorio/
 - https://angular.cr/blog/
+- https://angular.cr/blog/plantillas-pie-diabetico-previenen-ulceras/
+
+## Contenido y legal
 - https://angular.cr/tienda/
 - https://angular.cr/politica-de-privacidad/
 - https://angular.cr/terminos/

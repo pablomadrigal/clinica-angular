@@ -58,7 +58,8 @@ secciones = {
         "/desbridamiento-ultrasonico/", "/centrifuga-prp/", "/ozonoterapia-heridas/",
     )],
     "Equipo": ["/nuestros-especialistas/", "/sobre-el-dr-madrigal/"],
-    "Contenido y legal": ["/blog/", "/tienda/", "/politica-de-privacidad/", "/terminos/"],
+    "Blog (Centro de Conocimiento)": [s for s in slugs if s.startswith("/blog/")],
+    "Contenido y legal": ["/tienda/", "/politica-de-privacidad/", "/terminos/"],
 }
 
 lines = [

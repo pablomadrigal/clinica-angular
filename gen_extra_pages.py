@@ -521,7 +521,7 @@ def build_dr_madrigal():
 
 if __name__ == "__main__":
     build_instalaciones()
-    build_blog()
+    # build_blog()  → el blog ahora lo genera gen_blog.py (no sobrescribir)
     build_tienda()
     build_especialidades_index()
     build_podologia_categoria()
