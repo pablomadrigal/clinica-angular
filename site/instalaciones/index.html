@@ -54,7 +54,7 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="logo" href="/">Clínica <span>Angular</span></a>
-    <nav class="main-nav" aria-label="Navegación principal">
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
       <ul><li><a href="/">Inicio</a></li>
 <li><a href="/nuestra-clinica/">Nuestra Clínica</a></li>
 <li><a href="/especialidades/">Especialidades</a></li>
@@ -70,13 +70,13 @@
       <a class="btn btn-whatsapp" href="https://wa.me/50683056444?text=Hola%2C%20quisiera%20agendar%20una%20cita%20en%20Cl%C3%ADnica%20Angular." target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn btn-primary" href="/contactenos/">Agendar cita</a>
     </div>
-    <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú">☰</button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span class="nav-toggle-icon" aria-hidden="true"></span></button>
   </div>
 </header>
 
 <main id="main">
 <nav class="breadcrumb container" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <span>Instalaciones</span></nav>
-    <section class="hero" style="min-height:auto; padding:3rem 0;">
+    <section class="page-intro">
       <div class="container" data-animate>
         <h1>400 m² — Un edificio diseñado para el cuidado integral del pie y la cicatrización de heridas</h1>
         <p class="lead">Cada espacio de nuestras instalaciones responde a una función clínica específica —desde la valoración inicial hasta la esterilización del instrumental— siguiendo protocolos estrictos de bioseguridad y accesibilidad universal.</p>

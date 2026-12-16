@@ -30,7 +30,7 @@ def build_instalaciones():
     crumbs = [("Inicio", "/"), ("Instalaciones", None)]
     breadcrumb = breadcrumb_html(crumbs)
     hero = """
-    <section class="hero" style="min-height:auto; padding:3rem 0;">
+    <section class="page-intro">
       <div class="container" data-animate>
         <h1>400 m² — Un edificio diseñado para el cuidado integral del pie y la cicatrización de heridas</h1>
         <p class="lead">Cada espacio de nuestras instalaciones responde a una función clínica específica —desde la valoración inicial hasta la esterilización del instrumental— siguiendo protocolos estrictos de bioseguridad y accesibilidad universal.</p>
