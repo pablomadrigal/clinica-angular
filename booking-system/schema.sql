@@ -24,7 +24,7 @@ create table sedes (
 );
 
 insert into sedes (nombre, direccion, telefono) values
-    ('Guadalupe', 'Guadalupe, 75 metros oeste del Estadio Coyella Fonseca, San José, Costa Rica', '+50622538303');
+    ('Guadalupe', 'Guadalupe, 75 metros oeste del Estadio Colleya Fonseca, San José, Costa Rica', '+50622538303');
 
 -- ---------------------------------------------------------------------------
 -- PROFESIONALES
