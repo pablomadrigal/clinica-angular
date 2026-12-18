@@ -75,8 +75,8 @@
 
 <section style="padding-top:1.5rem;">
   <div class="container" data-animate>
-    <h1>Agenda tu cita en pocos pasos</h1>
-    <p>Elegí el servicio, el profesional, la sede y el horario que prefieras. Confirmamos por WhatsApp y correo.</p>
+    <h1>Agende su cita en pocos pasos</h1>
+    <p>Elija el servicio, el profesional, la sede y el horario que prefiera. Confirmamos por WhatsApp y correo.</p>
   </div>
 </section>
 
@@ -88,14 +88,14 @@
         <li class="step-pill" data-step="2"><span class="step-num" aria-hidden="true">2</span><span class="step-label"><span class="visually-hidden">Paso 2: </span>Profesional</span></li>
         <li class="step-pill" data-step="3"><span class="step-num" aria-hidden="true">3</span><span class="step-label"><span class="visually-hidden">Paso 3: </span>Sede</span></li>
         <li class="step-pill" data-step="4"><span class="step-num" aria-hidden="true">4</span><span class="step-label"><span class="visually-hidden">Paso 4: </span>Fecha y hora</span></li>
-        <li class="step-pill" data-step="5"><span class="step-num" aria-hidden="true">5</span><span class="step-label"><span class="visually-hidden">Paso 5: </span>Tus datos</span></li>
+        <li class="step-pill" data-step="5"><span class="step-num" aria-hidden="true">5</span><span class="step-label"><span class="visually-hidden">Paso 5: </span>Sus datos</span></li>
       </ol>
 
       <div class="booking-panel" data-panel="1">
         <div class="form-field">
-          <label for="servicio">¿Qué servicio necesitás?</label>
+          <label for="servicio">¿Qué servicio necesita?</label>
           <select id="servicio" name="servicio" required>
-            <option value="">Seleccioná un servicio</option>
+            <option value="">Seleccione un servicio</option>
             <option value="hongos">Hongos en las uñas (onicomicosis)</option>
             <option value="una-encarnada">Uña encarnada</option>
             <option value="verruga-plantar">Verruga plantar (VPH)</option>
@@ -113,7 +113,7 @@
             <option value="medicina-general">Medicina general</option>
             <option value="otro">Otro / no estoy seguro</option>
           </select>
-          <p class="error" role="alert">Elegí un servicio para continuar.</p>
+          <p class="error" role="alert">Elija un servicio para continuar.</p>
         </div>
         <button type="button" class="btn btn-primary" data-next="2">Continuar</button>
       </div>
@@ -155,7 +155,7 @@
         <div class="form-field">
           <label for="hora">Hora preferida</label>
           <select id="hora" name="hora" required>
-            <option value="">Seleccioná un horario</option>
+            <option value="">Seleccione un horario</option>
             <option>9:00 am</option><option>10:00 am</option><option>11:00 am</option>
             <option>1:00 pm</option><option>2:00 pm</option><option>3:00 pm</option><option>4:00 pm</option>
           </select>
@@ -169,22 +169,22 @@
 
       <div class="booking-panel" data-panel="5" hidden>
         <div class="form-field">
-          <label for="nombre">Tu nombre completo</label>
+          <label for="nombre">Su nombre completo</label>
           <input type="text" id="nombre" name="nombre" required minlength="2" autocomplete="name">
-          <p class="error" role="alert">Ingresá tu nombre (mínimo 2 caracteres).</p>
+          <p class="error" role="alert">Ingrese su nombre (mínimo 2 caracteres).</p>
         </div>
         <div class="form-field">
           <label for="email">Correo electrónico</label>
           <input type="email" id="email" name="email" required autocomplete="email">
-          <p class="error" role="alert">Ingresá un correo válido.</p>
+          <p class="error" role="alert">Ingrese un correo válido.</p>
         </div>
         <div class="form-field">
           <label for="celular">Celular (8 dígitos, Costa Rica)</label>
           <input type="tel" id="celular" name="celular" required pattern="[0-9]{8}" autocomplete="tel">
-          <p class="error" role="alert">Ingresá un celular válido de 8 dígitos.</p>
+          <p class="error" role="alert">Ingrese un celular válido de 8 dígitos.</p>
         </div>
         <div class="form-field">
-          <label for="mensaje">Contanos brevemente tu consulta (opcional)</label>
+          <label for="mensaje">Cuéntenos brevemente su consulta (opcional)</label>
           <textarea id="mensaje" name="mensaje" maxlength="500" rows="4"></textarea>
         </div>
         <div class="form-field">
@@ -192,7 +192,7 @@
             <input type="checkbox" id="consentimiento" name="consentimiento" required>
             <span>Acepto la <a href="/politica-de-privacidad/" target="_blank">Política de Privacidad</a> y el tratamiento de mis datos personales para gestionar esta cita.</span>
           </label>
-          <p class="error" role="alert">Debés aceptar la política de privacidad para continuar.</p>
+          <p class="error" role="alert">Debe aceptar la política de privacidad para continuar.</p>
         </div>
         <input type="hidden" id="origen" name="origen" value="">
         <div class="btn-row">
@@ -203,14 +203,14 @@
 
       <div class="booking-panel" data-panel="confirmacion" hidden>
         <div class="callout" role="status">
-          <strong>¡Tu solicitud quedó registrada!</strong>
-          <p style="margin:.6rem 0 0;">Un miembro del equipo confirmará tu cita por WhatsApp o correo en las próximas horas hábiles. Guardá este resumen:</p>
+          <strong>¡Su solicitud quedó registrada!</strong>
+          <p style="margin:.6rem 0 0;">Un miembro del equipo confirmará su cita por WhatsApp o correo en las próximas horas hábiles. Guarde este resumen:</p>
           <p id="resumen-cita" style="margin-top:.6rem; font-weight:600;"></p>
         </div>
         <h3>¿Cómo llegar?</h3>
         <p>Guadalupe, 75 metros oeste del Estadio Colleya Fonseca, San José, Costa Rica.</p>
         <h3>Instrucciones previas</h3>
-        <p>Llegá 10 minutos antes de tu horario. Si tu consulta es de podología, no es necesario preparar nada especial; si es una primera valoración de heridas, traé estudios o imágenes previas si las tenés.</p>
+        <p>Llegue 10 minutos antes de su horario. Si su consulta es de podología, no es necesario preparar nada especial; si es una primera valoración de heridas, traiga estudios o imágenes previas si las tiene.</p>
         <div class="btn-row">
           <a class="btn btn-whatsapp" href="https://wa.me/50683056444?text=Hola%2C%20acabo%20de%20agendar%20una%20cita%20desde%20la%20web." target="_blank" rel="noopener">Confirmar por WhatsApp</a>
           <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Angular+Guadalupe+San+Jos%C3%A9" target="_blank" rel="noopener">Cómo llegar (Google Maps)</a>
