@@ -62,12 +62,12 @@ BODY = """
 <section class="bg-alt">
   <div class="container split" style="gap:2rem;" data-animate>
     <div>
-      <h2>Nuestra Misión</h2>
-      <p>Brindar atención especializada en podología clínica, tratamiento avanzado de heridas, biomecánica y salud integral del pie, mediante diagnósticos precisos, tratamientos personalizados y protocolos basados en evidencia, orientados a prevenir complicaciones, aliviar el dolor, restaurar la función y sostener la calidad de vida de cada paciente.</p>
+      <h2>Nuestra misión</h2>
+      <p>Brindar atención especializada en podología clínica, pie diabético, curación avanzada de heridas y biomecánica, mediante una valoración rigurosa, tratamientos individualizados y protocolos basados en evidencia científica. Trabajamos para prevenir complicaciones <span style="white-space:nowrap">—incluidas</span> las <span style="white-space:nowrap">amputaciones—,</span> aliviar el dolor, mejorar la función del pie y preservar la autonomía y la calidad de vida de cada paciente, con un trato humano y respetuoso.</p>
     </div>
     <div>
-      <h2>Nuestra Visión</h2>
-      <p>Consolidarnos como la clínica privada de referencia en Costa Rica y Centroamérica en podología clínica avanzada, salud integral del pie y unidad de heridas complejas y regenerativas. Aspiramos a posicionar a Clínica Angular como un referente clínico y académico en América Latina.</p>
+      <h2>Nuestra visión</h2>
+      <p>Ser la clínica privada de referencia en Costa Rica y Centroamérica en podología clínica avanzada, pie diabético y heridas complejas, y proyectar a Clínica Angular como un centro clínico y académico reconocido en América Latina.</p>
     </div>
   </div>
 </section>
