@@ -154,7 +154,7 @@ BODY = f"""
           <p id="resumen-cita" style="margin-top:.6rem; font-weight:600;"></p>
         </div>
         <h3>¿Cómo llegar?</h3>
-        <p>Guadalupe, del Estadio Coyella Fonseca, 75 m oeste, San José, Costa Rica.</p>
+        <p>Guadalupe, 75 metros oeste del Estadio Colleya Fonseca, San José, Costa Rica.</p>
         <h3>Instrucciones previas</h3>
         <p>Llegá 10 minutos antes de tu horario. Si tu consulta es de podología, no es necesario preparar nada especial; si es una primera valoración de heridas, traé estudios o imágenes previas si las tenés.</p>
         <div class="btn-row">
@@ -173,7 +173,7 @@ BODY = f"""
       <p>Teléfono: <a href="tel:+50622538303">+(506) 2253-8303</a><br>
       WhatsApp: <a href="{wa_link('Hola, quisiera más información.')}">+(506) 8305-6444</a><br>
       Correo: <a href="mailto:info@angular.cr">info@angular.cr</a><br>
-      Dirección: Guadalupe, del Estadio Coyella Fonseca, 75 m oeste, San José, Costa Rica.<br>
+      Dirección: Guadalupe, 75 metros oeste del Estadio Colleya Fonseca, San José, Costa Rica.<br>
       Horario: Lunes a Viernes 9:00 am – 5:00 pm · Sábado 9:00 am – 1:00 pm · Domingo cerrado.</p>
       <p><strong>Accesibilidad:</strong> instalaciones conformes a la Ley 7600, rampa de acceso y servicio sanitario adaptado. Parqueo para 8 vehículos.</p>
     </div>

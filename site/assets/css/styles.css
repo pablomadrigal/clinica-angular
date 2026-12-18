@@ -571,8 +571,9 @@ table.ref-table th, table.ref-table td{ text-align: left; padding: .6rem .8rem; 
 .article-body .callout li:last-child{ margin-bottom: 0; }
 .article-body .clinic-box{ border-left-color: var(--color-primary); }
 .article-body .clinic-box p{ margin-top: .6rem; }
-.article-body .alarm-box{ border-left-color: var(--color-error); background: #FCEEEE; }
-.article-body .alarm-box strong{ color: var(--color-error); }
+.alarm-box{ border-left-color: var(--color-error); background: #FCEEEE; }
+.alarm-box strong{ color: var(--color-error); }
+.alarm-box ul{ margin: .7rem 0; }
 .article-body .faq-list{ margin-bottom: 1rem; }
 .recs li::marker{ color: var(--color-primary); font-weight: 700; }
 

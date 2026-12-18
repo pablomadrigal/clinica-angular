@@ -17,7 +17,7 @@ SCHEMA = f"""<script type="application/ld+json">
       "priceRange": "$$",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Del Estadio Coyella Fonseca, 75 m oeste",
+        "streetAddress": "75 metros oeste del Estadio Colleya Fonseca",
         "addressLocality": "Guadalupe",
         "addressRegion": "San José",
         "addressCountry": "CR"
