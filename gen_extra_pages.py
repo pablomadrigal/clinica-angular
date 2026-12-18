@@ -420,7 +420,7 @@ def build_especialistas_index():
       <div class="card-body">
         <h3>Dr. Marvin Madrigal</h3>
         <p class="role">Fundador y Director — Podología Clínica y Curación de Heridas</p>
-        <p>Enfermero y podólogo clínico. Más de 11 años de trayectoria. Perfil completo de formación y filosofía clínica.</p>
+        <p>Enfermero y podólogo clínico. Tratamiento avanzado de heridas desde 2000 y podología clínica avanzada desde 2015. Perfil completo de formación y filosofía clínica.</p>
       </div>
     </a>
     """

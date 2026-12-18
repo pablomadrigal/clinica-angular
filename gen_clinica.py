@@ -23,7 +23,7 @@ BODY = """
     <h1>Ciencia clínica, tecnología de vanguardia y trato humano al servicio de la salud del pie</h1>
     <p>Somos un centro costarricense especializado en podología clínica avanzada, tratamiento integral del pie diabético, manejo avanzado de heridas, biomecánica, ortopodología y fisioterapia. Cada paciente recibe una valoración clínica integral orientada a identificar la causa raíz de su condición —no solo a tratar el síntoma— y a construir un plan terapéutico individualizado, sustentado en evidencia científica actualizada.</p>
     <p>Nuestro modelo de atención integra criterio clínico riguroso, tecnología diagnóstica y terapéutica de última generación —incluyendo terapia láser de alta potencia—, protocolos clínicos estandarizados, un sistema de expediente clínico electrónico y un equipo multidisciplinario comprometido con la excelencia asistencial.</p>
-    <p>Con más de 11 años de trayectoria clínica ininterrumpida, actualmente atendemos entre 50 y 70 consultas especializadas por semana.</p>
+    <p>Trabajamos en tratamiento avanzado de heridas desde el año 2000 y en podología clínica avanzada desde 2015. Actualmente atendemos entre 50 y 70 consultas especializadas por semana.</p>
   </div>
 </section>
 
