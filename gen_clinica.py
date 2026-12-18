@@ -74,15 +74,16 @@ BODY = """
 
 <section data-animate>
   <div class="container">
-    <h2>Nuestros Valores</h2>
+    <h2>Nuestros valores</h2>
     <ul>
-      <li><strong>Compromiso con el paciente</strong> — cada decisión clínica prioriza su seguridad, bienestar y calidad de vida.</li>
-      <li><strong>Excelencia clínica</strong> — actuamos con rigor científico, criterio clínico profesional y mejora continua.</li>
-      <li><strong>Humanización</strong> — escuchamos, acompañamos y atendemos con empatía y respeto.</li>
+      <li><strong>Seguridad y compromiso con el paciente</strong> — cada decisión clínica prioriza su seguridad, su bienestar y su calidad de vida.</li>
+      <li><strong>Resolutividad</strong> — buscamos la causa del problema y trabajamos con un plan claro, metas medibles y seguimiento continuo.</li>
+      <li><strong>Excelencia clínica</strong> — actuamos con rigor científico, criterio profesional y mejora continua.</li>
+      <li><strong>Humanización</strong> — escuchamos, acompañamos y atendemos a cada persona con empatía y respeto.</li>
+      <li><strong>Respeto por la dimensión espiritual</strong> — reconocemos que la salud también abarca las creencias, los valores y el sentido de vida de cada paciente, y los respetamos en cada decisión de cuidado.</li>
       <li><strong>Ética e integridad</strong> — ejercemos con honestidad, transparencia y responsabilidad profesional.</li>
-      <li><strong>Innovación responsable</strong> — incorporamos tecnologías y procedimientos respaldados por evidencia.</li>
-      <li><strong>Trabajo multidisciplinario</strong> — integramos disciplinas para soluciones más completas y efectivas.</li>
-      <li><strong>Docencia e investigación</strong> — promovemos la actualización permanente y la generación de conocimiento.</li>
+      <li><strong>Innovación responsable</strong> — incorporamos tecnologías y procedimientos solo cuando la evidencia científica respalda su beneficio.</li>
+      <li><strong>Docencia e investigación</strong> — promovemos la actualización permanente y la generación de conocimiento clínico.</li>
     </ul>
   </div>
 </section>
