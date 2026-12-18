@@ -2,6 +2,17 @@
 import json
 from gen_common import page, DOMINIO, write_page
 
+FAQS = [
+    ("¿Dónde está ubicada Clínica Angular?",
+     "Clínica Angular está en Guadalupe, Goicoechea, San José, Costa Rica, 75 metros oeste del Estadio Colleya Fonseca. Atiende pacientes de toda el Área Metropolitana y del resto del país que necesitan atención podológica especializada, en especial en pie diabético, heridas que no cierran y alteraciones de la pisada."),
+    ("¿Qué incluye la valoración podológica integral?",
+     "Incluye la historia clínica, la revisión del estado de la piel, de las uñas, de la circulación y de la sensibilidad, la identificación de alteraciones o factores de riesgo del pie y el análisis de la pisada cuando corresponde. El objetivo es identificar la causa del problema y definir un plan de tratamiento individualizado, con metas y controles medibles."),
+    ("¿Atienden a personas con diabetes?",
+     "Sí. El pie diabético es una de nuestras áreas principales. Realizamos la valoración del riesgo, educación preventiva y el tratamiento de heridas. Si usted tiene diabetes, se recomienda revisar sus pies al menos una vez al año, o con más frecuencia si tiene factores de riesgo."),
+    ("¿Se necesita una referencia médica para agendar?",
+     "Puede agendar directamente por WhatsApp. Si usted ya tiene un médico tratante, le recomendamos traer sus exámenes recientes y la lista de los medicamentos que toma, para que la valoración sea más completa."),
+]
+
 SLUG = "/nuestra-clinica/"
 SCHEMA = f"""<script type="application/ld+json">
 {json.dumps({
@@ -10,6 +21,9 @@ SCHEMA = f"""<script type="application/ld+json">
     {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Inicio", "item": DOMINIO + "/"},
         {"@type": "ListItem", "position": 2, "name": "Nuestra Clínica", "item": DOMINIO + SLUG}
+    ]},
+    {"@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQS
     ]}
   ]
 }, ensure_ascii=False, indent=2)}
@@ -20,10 +34,28 @@ BODY = """
 
 <section style="padding-top:1.5rem;">
   <div class="container" data-animate>
-    <h1>Ciencia clínica, tecnología de vanguardia y trato humano al servicio de la salud del pie</h1>
-    <p>Somos un centro costarricense especializado en podología clínica avanzada, tratamiento integral del pie diabético, manejo avanzado de heridas, biomecánica, ortopodología y fisioterapia. Cada paciente recibe una valoración clínica integral orientada a identificar la causa raíz de su condición —no solo a tratar el síntoma— y a construir un plan terapéutico individualizado, sustentado en evidencia científica actualizada.</p>
-    <p>Nuestro modelo de atención integra criterio clínico riguroso, tecnología diagnóstica y terapéutica de última generación —incluyendo terapia láser de alta potencia—, protocolos clínicos estandarizados, un sistema de expediente clínico electrónico y un equipo multidisciplinario comprometido con la excelencia asistencial.</p>
-    <p>Con más de 11 años de trayectoria clínica ininterrumpida, actualmente atendemos entre 50 y 70 consultas especializadas por semana.</p>
+    <h1>Clínica Angular: podología clínica, pie diabético y curación avanzada de heridas en Costa Rica</h1>
+    <p>Clínica Angular es un centro especializado en podología clínica, ubicado en Guadalupe, San José, Costa Rica. Atendemos pie diabético, heridas que no cierran, alteraciones de la pisada y otros problemas del pie. Cada paciente inicia con una valoración clínica integral que busca la causa del problema, no solo el síntoma.</p>
+
+    <h2>¿Cómo trabajamos?</h2>
+    <p>A partir de esa valoración construimos un plan de tratamiento individualizado, basado en evidencia científica actualizada y en protocolos clínicos estandarizados. Cada paso tiene un criterio, un objetivo y una forma de medir la evolución.</p>
+
+    <h2>¿Qué servicios ofrecemos?</h2>
+    <ul>
+      <li><a href="/especialidades/">Podología clínica avanzada</a>.</li>
+      <li><a href="/pie-diabetico/">Pie diabético</a>: valoración del riesgo, prevención y tratamiento.</li>
+      <li><a href="/heridas-cronicas/">Curación avanzada de heridas</a>.</li>
+      <li><a href="/biomecanica-plantillas/">Biomecánica y ortopodología</a>: estudio de la pisada y plantillas a la medida.</li>
+      <li><a href="/fisioterapia/">Fisioterapia</a>.</li>
+      <li>Apoyo interdisciplinario en <a href="/medicina-general/">medicina general</a> y <a href="/psicologia-clinica/">psicología clínica</a>.</li>
+    </ul>
+
+    <h2>¿Con qué tecnología contamos?</h2>
+    <p>Disponemos de <a href="/k-laser-cube-4/">láser terapéutico de alta potencia (clase IV)</a>, que usamos como complemento del tratamiento cuando la valoración clínica lo indica. Su expediente clínico es electrónico: cada valoración y cada control quedan registrados, lo que da continuidad a su tratamiento y permite compartir la información con su médico tratante cuando usted lo autorice.</p>
+
+    <h2>¿Quién dirige la clínica?</h2>
+    <p>La dirección clínica está a cargo del <a href="/sobre-el-dr-madrigal/">Dr. Marvin Madrigal Chaves</a>, enfermero (Colegio de Enfermeras de Costa Rica, código 2610) y técnico en podología clínica (Colegio de Médicos y Cirujanos de Costa Rica, código TEC5185), con Maestría en Intervención Terapéutica (UCR) y profesor universitario. Lo acompaña un <a href="/nuestros-especialistas/">equipo de diez profesionales</a> en podología, enfermería, fisioterapia, medicina general, psicología clínica y audiología.</p>
+    <p>Trabajamos en tratamiento avanzado de heridas desde el año 2000 y en podología clínica avanzada desde 2015. Actualmente atendemos entre 50 y 70 consultas especializadas por semana.</p>
   </div>
 </section>
 
@@ -76,6 +108,28 @@ BODY = """
   </div>
 </section>
 
+<section class="bg-alt" data-animate>
+  <div class="container">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq-list">
+""" + "".join(f'      <details class="faq-item"><summary>{q}</summary><p>{a}</p></details>\n' for q, a in FAQS) + """    </div>
+  </div>
+</section>
+
+<section data-animate>
+  <div class="container">
+    <aside class="callout alarm-box" role="note">
+      <strong>Si usted tiene diabetes, no espere: busque atención el mismo día si nota en su pie:</strong>
+      <ul>
+        <li>una herida o ampolla nueva, aunque no duela;</li>
+        <li>enrojecimiento, calor, hinchazón, secreción o mal olor;</li>
+        <li>un pie caliente e hinchado, aunque no tenga herida.</li>
+      </ul>
+      <p>Este contenido es informativo y no sustituye una valoración clínica.</p>
+    </aside>
+  </div>
+</section>
+
 <section class="brand-strip text-center" data-animate>
   <div class="container">
     <h2>Conocé al equipo detrás de este criterio clínico</h2>
@@ -86,8 +140,8 @@ BODY = """
 
 HTML = page(
     slug=SLUG,
-    title="Nuestra Clínica: Misión, Visión y Valores | Angular",
-    description="Conozca la misión, visión y valores de Clínica Angular en San José, Costa Rica: atención especializada en podología y heridas.",
+    title="Nuestra Clínica: podología, pie diabético y heridas | Angular",
+    description="Clínica Angular en Guadalupe, San José: podología clínica, pie diabético y curación avanzada de heridas. Cómo trabajamos, equipo y preguntas frecuentes.",
     body_html=BODY,
     schema_json=SCHEMA,
     active_path="/nuestra-clinica/",

@@ -67,7 +67,7 @@ lines = [
     "",
     "Clínica Angular es un centro especializado en podología clínica avanzada, pie diabético,",
     "tratamiento avanzado de heridas, fisioterapia, psicología clínica y medicina general,",
-    "ubicado en Guadalupe, San José, Costa Rica. Más de 11 años de trayectoria clínica continua.",
+    "ubicado en Guadalupe, San José, Costa Rica. Tratamiento avanzado de heridas desde 2000 y podología clínica avanzada desde 2015.",
     "",
     "Contacto: +(506) 2253-8303 · WhatsApp +(506) 8305-6444 · info@angular.cr",
     "",
