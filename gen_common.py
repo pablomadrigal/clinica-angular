@@ -8,7 +8,7 @@ TEL_DISPLAY = "+(506) 2253-8303"
 WA = "50683056444"
 WA_DISPLAY = "+(506) 8305-6444"
 CORREO = "info@angular.cr"
-DIRECCION = "Guadalupe, 75 metros oeste del Estadio Colleya Fonseca, San José, Costa Rica"
+DIRECCION = "Guadalupe, 75 metros oeste del Estadio Coyella Fonseca, San José, Costa Rica"
 HORARIO = "Lunes a Viernes 9:00 am – 5:00 pm · Sábado 9:00 am – 1:00 pm · Domingo cerrado"
 
 

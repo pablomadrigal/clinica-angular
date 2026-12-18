@@ -4,7 +4,7 @@ from gen_common import page, DOMINIO, write_page
 
 FAQS = [
     ("¿Dónde está ubicada Clínica Angular?",
-     "Clínica Angular está en Guadalupe, Goicoechea, San José, Costa Rica, 75 metros oeste del Estadio Colleya Fonseca. Atiende pacientes de toda el Área Metropolitana y del resto del país que necesitan atención podológica especializada, en especial en pie diabético, heridas que no cierran y alteraciones de la pisada."),
+     "Clínica Angular está en Guadalupe, Goicoechea, San José, Costa Rica, 75 metros oeste del Estadio Coyella Fonseca. Atiende pacientes de toda el Área Metropolitana y del resto del país que necesitan atención podológica especializada, en especial en pie diabético, heridas que no cierran y alteraciones de la pisada."),
     ("¿Qué incluye la valoración podológica integral?",
      "Incluye la historia clínica, la revisión del estado de la piel, de las uñas, de la circulación y de la sensibilidad, la identificación de alteraciones o factores de riesgo del pie y el análisis de la pisada cuando corresponde. El objetivo es identificar la causa del problema y definir un plan de tratamiento individualizado, con metas y controles medibles."),
     ("¿Atienden a personas con diabetes?",

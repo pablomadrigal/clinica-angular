@@ -6,7 +6,7 @@ window.ANGULAR = {
   whatsapp: "50683056444",
   whatsappDisplay: "+(506) 8305-6444",
   correo: "info@angular.cr",
-  direccion: "Guadalupe, 75 metros oeste del Estadio Colleya Fonseca, San José, Costa Rica",
+  direccion: "Guadalupe, 75 metros oeste del Estadio Coyella Fonseca, San José, Costa Rica",
   horario: "Lunes a Viernes 9:00 am – 5:00 pm · Sábado 9:00 am – 1:00 pm · Domingo cerrado",
   whatsappUrl: function (mensaje) {
     var base = "https://wa.me/" + this.whatsapp;
