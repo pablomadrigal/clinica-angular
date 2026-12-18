@@ -67,7 +67,7 @@ BODY = """
     </div>
     <div>
       <h2>Nuestra visión</h2>
-      <p>Ser la clínica privada de referencia en Costa Rica y Centroamérica en podología clínica avanzada, pie diabético y heridas complejas, y proyectar a Clínica Angular como un centro clínico y académico reconocido en América Latina.</p>
+      <p>Ser la clínica privada de referencia en Costa Rica y Centroamérica en podología clínica avanzada, pie diabético y heridas complejas, a la vanguardia en la incorporación de tecnología validada por la evidencia científica, y proyectar a Clínica Angular como un centro clínico y académico reconocido en América Latina.</p>
     </div>
   </div>
 </section>
