@@ -32,8 +32,11 @@ SCHEMA = f"""<script type="application/ld+json">
 BODY = """
 <nav class="breadcrumb container" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <span>Nuestra Clínica</span></nav>
 
-<section style="padding-top:1.5rem;">
-  <div class="container" data-animate>
+<div class="nc-progress" aria-hidden="true"></div>
+
+<section class="nc-chapter" style="padding-top:1.5rem;">
+  <div class="container nc-stagger">
+    <p class="nc-eyebrow"><span class="nc-num">01</span><span class="nc-rule" aria-hidden="true"></span><span class="nc-label">Nuestra clínica</span></p>
     <h1>Clínica Angular: podología clínica, pie diabético y curación avanzada de heridas en Costa Rica</h1>
     <p>Clínica Angular es un centro especializado en podología clínica, ubicado en Guadalupe, San José, Costa Rica. Atendemos pie diabético, heridas que no cierran, alteraciones de la pisada y otros problemas del pie. Cada paciente inicia con una valoración clínica integral que busca la causa del problema, no solo el síntoma.</p>
 
@@ -59,23 +62,28 @@ BODY = """
   </div>
 </section>
 
-<section class="bg-alt">
-  <div class="container split" style="gap:2rem;" data-animate>
-    <div>
+<section class="bg-alt nc-chapter nc-mv">
+  <div class="container">
+    <p class="nc-eyebrow"><span class="nc-num">02</span><span class="nc-rule" aria-hidden="true"></span><span class="nc-label">Misión y visión</span></p>
+  </div>
+  <div class="container split nc-split" style="gap:2rem;">
+    <span class="nc-vline" aria-hidden="true"></span>
+    <div class="nc-card">
       <h2>Nuestra misión</h2>
       <p>Brindar atención especializada en podología clínica, pie diabético, curación avanzada de heridas y biomecánica, mediante una valoración rigurosa, tratamientos individualizados y protocolos basados en evidencia científica. Trabajamos para prevenir complicaciones <span style="white-space:nowrap">—incluidas</span> las <span style="white-space:nowrap">amputaciones—,</span> aliviar el dolor, mejorar la función del pie y preservar la autonomía y la calidad de vida de cada paciente, con un trato humano y respetuoso.</p>
     </div>
-    <div>
+    <div class="nc-card">
       <h2>Nuestra visión</h2>
       <p>Ser la clínica privada de referencia en Costa Rica y Centroamérica en podología clínica avanzada, pie diabético y heridas complejas, a la vanguardia en la incorporación de tecnología validada por la evidencia científica, y proyectar a Clínica Angular como un centro clínico y académico reconocido en América Latina.</p>
     </div>
   </div>
 </section>
 
-<section data-animate>
+<section class="nc-chapter">
   <div class="container">
+    <p class="nc-eyebrow"><span class="nc-num">03</span><span class="nc-rule" aria-hidden="true"></span><span class="nc-label">Valores</span></p>
     <h2>Nuestros valores</h2>
-    <ul>
+    <ul class="nc-list nc-grid">
       <li><strong>Seguridad y compromiso con el paciente</strong> — cada decisión clínica prioriza su seguridad, su bienestar y su calidad de vida.</li>
       <li><strong>Resolutividad</strong> — buscamos la causa del problema y trabajamos con un plan claro, metas medibles y seguimiento continuo.</li>
       <li><strong>Excelencia clínica</strong> — actuamos con rigor científico, criterio profesional y mejora continua.</li>
@@ -88,10 +96,11 @@ BODY = """
   </div>
 </section>
 
-<section class="bg-alt" data-animate>
+<section class="bg-alt nc-chapter">
   <div class="container">
+    <p class="nc-eyebrow"><span class="nc-num">04</span><span class="nc-rule" aria-hidden="true"></span><span class="nc-label">Diferenciales</span></p>
     <h2>¿Qué nos diferencia?</h2>
-    <ul>
+    <ul class="nc-list">
       <li><strong>Dirección clínica y académica</strong> — la clínica está dirigida por el <a href="/sobre-el-dr-madrigal/">Dr. Marvin Madrigal Chaves</a>, enfermero (Colegio de Enfermeras de Costa Rica, código 2610), técnico en podología clínica (Colegio de Médicos y Cirujanos de Costa Rica, código TEC5185) y profesor universitario.</li>
       <li><strong>Pie diabético con criterios internacionales</strong> — en pacientes con diabetes y en heridas complejas, clasificamos el riesgo con sistemas reconocidos internacionalmente, como los del IWGDF (Grupo de Trabajo Internacional sobre el Pie Diabético), para definir prioridades y tiempos de atención.</li>
       <li><strong>Decisiones basadas en evidencia</strong> — aplicamos protocolos clínicos con una base estandarizada y una aplicación individualizada, actualizados según la evidencia científica más reciente.</li>
@@ -103,15 +112,16 @@ BODY = """
   </div>
 </section>
 
-<section data-animate>
+<section class="nc-chapter">
   <div class="container">
+    <p class="nc-eyebrow"><span class="nc-num">05</span><span class="nc-rule" aria-hidden="true"></span><span class="nc-label">Calidad y seguridad</span></p>
     <h2>Nuestro compromiso con la calidad y su seguridad</h2>
     <p>Su seguridad es el primer criterio de cada procedimiento. Por eso:</p>
-    <ul>
-      <li>Procesamos todo el instrumental en dos etapas: primero, desinfección química en frío y, luego, esterilización en autoclave de vapor de grado médico, con controles de calidad periódicos. Lo abrimos frente a usted al inicio de su atención.</li>
-      <li>Aplicamos protocolos de bioseguridad en cada consulta: desinfección del área clínica entre pacientes y uso de material desechable cuando corresponde.</li>
-      <li>Nuestro equipo participa en un programa de formación continua.</li>
-      <li>Su información clínica se registra en un expediente electrónico seguro y confidencial, conforme a la normativa costarricense de protección de datos personales.</li>
+    <ul class="nc-checks">
+      <li><svg class="nc-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>Procesamos todo el instrumental en dos etapas: primero, desinfección química en frío y, luego, esterilización en autoclave de vapor de grado médico, con controles de calidad periódicos. Lo abrimos frente a usted al inicio de su atención.</span></li>
+      <li><svg class="nc-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>Aplicamos protocolos de bioseguridad en cada consulta: desinfección del área clínica entre pacientes y uso de material desechable cuando corresponde.</span></li>
+      <li><svg class="nc-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>Nuestro equipo participa en un programa de formación continua.</span></li>
+      <li><svg class="nc-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>Su información clínica se registra en un expediente electrónico seguro y confidencial, conforme a la normativa costarricense de protección de datos personales.</span></li>
     </ul>
     <p>Clínica Angular cuenta con permiso sanitario de funcionamiento del Ministerio de Salud.</p>
   </div>
@@ -154,6 +164,7 @@ HTML = page(
     body_html=BODY,
     schema_json=SCHEMA,
     active_path="/nuestra-clinica/",
+    extra_scripts='<script src="/assets/js/clinica-motion.js"></script>',
 )
 write_page(SLUG, HTML)
 print("Nuestra Clínica generada.")

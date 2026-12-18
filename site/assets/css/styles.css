@@ -601,3 +601,48 @@ table.ref-table th, table.ref-table td{ text-align: left; padding: .6rem .8rem; 
   .article-table td[data-label]::before{ content: attr(data-label) ": "; font-weight: 700; color: var(--color-text-soft); font-size: .78rem; text-transform: uppercase; letter-spacing: .03em; }
   .article-table td[data-label="Qué podemos afirmar"]::before{ content: none; }
 }
+
+/* ---------- Nuestra Clínica: capítulos y transiciones ---------- */
+.nc-progress{
+  position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 101;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  transform-origin: 0 50%; transform: scaleX(0); pointer-events: none;
+}
+.nc-eyebrow{
+  display: flex; align-items: center; gap: .75rem;
+  margin: 0 0 1rem; font-size: .8rem; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--color-primary-dark);
+}
+.nc-num{ font-family: var(--font-display); font-size: 1rem; letter-spacing: 0; color: #B45309; }
+.nc-rule{ display: block; width: 2.75rem; height: 2px; background: var(--color-accent); transform-origin: 0 50%; }
+.nc-split{ position: relative; }
+.nc-vline{ display: none; }
+@media (min-width: 48rem){
+  .nc-vline{
+    display: block; position: absolute; top: .5rem; bottom: .5rem; left: 50%; width: 1px;
+    background: linear-gradient(180deg, transparent, var(--color-accent) 20%, var(--color-accent) 80%, transparent);
+    transform-origin: 50% 0; opacity: .6;
+  }
+  .nc-mv .nc-card:last-of-type{ padding-left: 1.5rem; }
+  .nc-mv .nc-card:first-of-type{ padding-right: 1.5rem; }
+}
+.nc-list{ list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; gap: .9rem; }
+.nc-list li{
+  position: relative; margin: 0; padding: .95rem 1.1rem .95rem 1.35rem;
+  background: var(--color-white); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.nc-list li::before{
+  content: ""; position: absolute; left: 0; top: .9rem; bottom: .9rem; width: 3px;
+  border-radius: 0 3px 3px 0; background: var(--color-accent);
+}
+.bg-alt .nc-list li{ background: var(--color-bg); }
+@media (hover: hover){
+  .nc-list li:hover{ transform: translateY(-2px); box-shadow: var(--shadow-md); }
+}
+@media (min-width: 48rem){ .nc-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.nc-checks{ list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: 1rem; }
+.nc-checks li{ display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: .85rem; align-items: start; margin: 0; }
+.nc-check{ width: 1.6rem; height: 1.6rem; margin-top: .15rem; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.nc-check circle{ stroke: var(--color-border); stroke-width: 1.5; }
+.nc-check path{ stroke: #1E7A4C; stroke-width: 2.2; }
