@@ -207,13 +207,6 @@ def build_especialidades_index():
     slug = "/especialidades/"
     crumbs = [("Inicio", "/"), ("Especialidades", None)]
     breadcrumb = breadcrumb_html(crumbs)
-    icon_svg = {
-     "pie": '<path d="M9 3c-2 0-3 2-3 5 0 2 1 3 1 5s-1 3-1 5c0 2 1.5 3 3.5 3S13 20 13 18c0-3 2-4 2-7 0-4-3-8-6-8z"/><circle cx="16.5" cy="4.5" r="1.2"/><circle cx="19" cy="7" r="1"/>',
-     "heridas": '<rect x="3" y="8.5" width="18" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M10.2 10.6l3.6 2.8M11 13.6l2-2.6"/>',
-     "fisio": '<circle cx="12" cy="4.5" r="2"/><path d="M12 7v6m0 0l-3.5 7M12 13l3.5 7M6 10l6-1.5L18 10"/>',
-     "psico": '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M8.5 11h2l1-2 1.5 4 1-2h1.5"/>',
-     "medicina": '<path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/>',
-    }
     cats = [
      ("01","pie","Podología Clínica","/especialidades/podologia/","Onicomicosis, uña encarnada, verrugas plantares, deformidades, pie geriátrico y pediátrico, callos, pie de riesgo, ortopodología y más."),
      ("02","heridas",'<strong>Enfermería: Clínica de Heridas y Pie Diabético</strong>',"/heridas-cronicas/","Tratamiento avanzado de heridas crónicas y úlceras de difícil cierre."),
@@ -221,11 +214,10 @@ def build_especialidades_index():
      ("04","psico","Psicología Clínica","/psicologia-clinica/","Terapia individual, de pareja y familia: ansiedad, depresión, duelo y trastorno por déficit atencional."),
      ("05","medicina","Medicina General","/medicina-general/","Valoración médica general en coordinación con el equipo multidisciplinario."),
     ]
-    def _card(n, ic, nombre, url, desc):
+    def _card(n, _ic, nombre, url, desc):
         return f'''<a class="spec-card" href="{url}">
           <div class="spec-card__head" aria-hidden="true">
             <span class="spec-card__num">{n}</span>
-            <svg class="spec-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{icon_svg[ic]}</svg>
             <span class="spec-card__brand">Clínica Angular</span>
           </div>
           <div class="spec-card__body"><h3>{nombre}</h3><p>{desc}</p><span class="spec-card__more">Ver especialidad <span aria-hidden="true">→</span></span></div>

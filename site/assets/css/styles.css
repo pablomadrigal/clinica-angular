@@ -673,7 +673,7 @@ table.ref-table th, table.ref-table td{ text-align: left; padding: .6rem .8rem; 
 }
 .spec-card__head{
   position: relative; isolation: isolate; overflow: hidden;
-  min-height: 9.5rem; padding: 1.25rem 1.4rem;
+  min-height: 7.5rem; padding: 1.25rem 1.4rem;
   display: flex; flex-direction: column; justify-content: flex-end; gap: .35rem;
   background: linear-gradient(135deg, #5b3a8f 0%, #4C1578 55%, #3c2763 100%);
 }
@@ -681,21 +681,15 @@ table.ref-table th, table.ref-table td{ text-align: left; padding: .6rem .8rem; 
   content: ""; position: absolute; border-radius: 50%; z-index: -1;
   transition: transform .7s cubic-bezier(.2,.7,.2,1);
 }
-.spec-card__head::before{ width: 9rem; height: 9rem; right: -2.5rem; top: -3.5rem; background: rgba(217,119,6,.22); }
 .spec-card__head::after{ width: 11rem; height: 11rem; left: -4rem; bottom: -6rem; background: rgba(244,239,249,.09); }
 .spec-card__num{
   position: absolute; top: 1rem; left: 1.4rem;
   font-family: var(--font-display); font-size: .85rem; letter-spacing: .18em;
   color: rgba(243,197,122,.75);
 }
-.spec-card__icon{
-  position: absolute; top: 1rem; right: 1.2rem; width: 2.6rem; height: 2.6rem;
-  color: var(--color-accent-light); opacity: .9;
-  transition: transform .5s cubic-bezier(.2,.7,.2,1);
-}
 .spec-card__brand{
   font-family: var(--font-display); font-weight: 600; line-height: 1.05;
-  font-size: clamp(1.7rem, 1.35rem + 1vw, 2.15rem);
+  font-size: 1.05rem;
   color: var(--color-accent-light); letter-spacing: -.01em;
 }
 .spec-card__body{ padding: 1.4rem 1.5rem 1.5rem; flex: 1; display: flex; flex-direction: column; }
@@ -711,9 +705,7 @@ table.ref-table th, table.ref-table td{ text-align: left; padding: .6rem .8rem; 
 
 @media (hover: hover){
   .spec-card:hover{ transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: #cdb8e6; }
-  .spec-card:hover .spec-card__head::before{ transform: scale(1.25) translate(-.5rem, .5rem); }
   .spec-card:hover .spec-card__head::after{ transform: scale(1.15) translate(.5rem, -.5rem); }
-  .spec-card:hover .spec-card__icon{ transform: rotate(-8deg) scale(1.08); }
   .spec-card:hover .spec-card__more span{ transform: translateX(5px); }
 }
 .spec-card:focus-visible{ outline: 3px solid var(--color-accent); outline-offset: 3px; }
