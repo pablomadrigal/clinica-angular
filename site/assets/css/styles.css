@@ -646,3 +646,69 @@ table.ref-table th, table.ref-table td{ text-align: left; padding: .6rem .8rem; 
 .nc-check{ width: 1.6rem; height: 1.6rem; margin-top: .15rem; fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .nc-check circle{ stroke: var(--color-border); stroke-width: 1.5; }
 .nc-check path{ stroke: #1E7A4C; stroke-width: 2.2; }
+
+/* ---------- Especialidades: tarjetas con encabezado de marca ----------
+   Teléfono: 1 columna · tablet: 2 · escritorio: 3 arriba + 2 centradas */
+.spec-grid{
+  display: grid; gap: 1.5rem; margin-top: 1.75rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 40rem){ .spec-grid{ grid-template-columns: repeat(2, 1fr); gap: 1.75rem; } }
+@media (min-width: 64rem){
+  .spec-grid{ grid-template-columns: repeat(6, 1fr); gap: 2rem; margin-top: 2.5rem; }
+  .spec-grid > .spec-card{ grid-column: span 2; }
+  .spec-grid > .spec-card:nth-child(4){ grid-column: 2 / span 2; }
+  .spec-grid > .spec-card:nth-child(5){ grid-column: 4 / span 2; }
+}
+@media (min-width: 40rem) and (max-width: 63.99rem){
+  .spec-grid > .spec-card:last-child:nth-child(odd){ grid-column: 1 / -1; max-width: calc(50% - .875rem); justify-self: center; }
+}
+
+.spec-card{
+  position: relative; display: flex; flex-direction: column;
+  background: #fff; border: 1px solid var(--color-border); border-radius: var(--radius-lg);
+  overflow: hidden; text-decoration: none; color: var(--color-text);
+  box-shadow: var(--shadow-sm);
+  transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s ease, border-color .45s ease;
+}
+.spec-card__head{
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: 7.5rem; padding: 1.25rem 1.4rem;
+  display: flex; flex-direction: column; justify-content: flex-end; gap: .35rem;
+  background: linear-gradient(135deg, #5b3a8f 0%, #4C1578 55%, #3c2763 100%);
+}
+.spec-card__head::before, .spec-card__head::after{
+  content: ""; position: absolute; border-radius: 50%; z-index: -1;
+  transition: transform .7s cubic-bezier(.2,.7,.2,1);
+}
+.spec-card__head::after{ width: 11rem; height: 11rem; left: -4rem; bottom: -6rem; background: rgba(244,239,249,.09); }
+.spec-card__num{
+  position: absolute; top: 1rem; left: 1.4rem;
+  font-family: var(--font-display); font-size: .85rem; letter-spacing: .18em;
+  color: rgba(243,197,122,.75);
+}
+.spec-card__brand{
+  font-family: var(--font-display); font-weight: 600; line-height: 1.05;
+  font-size: 1.05rem;
+  color: var(--color-accent-light); letter-spacing: -.01em;
+}
+.spec-card__body{ padding: 1.4rem 1.5rem 1.5rem; flex: 1; display: flex; flex-direction: column; }
+.spec-card h3{ font-size: 1.22rem; margin-bottom: .55rem; color: var(--color-primary-dark); }
+.spec-card h3 strong{ font-weight: 700; }
+.spec-card p{ font-size: .98rem; color: var(--color-text-muted); margin-bottom: 1.1rem; flex: 1; }
+.spec-card__more{
+  font-weight: 600; font-size: .92rem; color: var(--color-primary);
+  display: inline-flex; gap: .4rem; align-items: center;
+  border-top: 1px solid var(--color-border); padding-top: .9rem;
+}
+.spec-card__more span{ transition: transform .35s ease; }
+
+@media (hover: hover){
+  .spec-card:hover{ transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: #cdb8e6; }
+  .spec-card:hover .spec-card__head::after{ transform: scale(1.15) translate(.5rem, -.5rem); }
+  .spec-card:hover .spec-card__more span{ transform: translateX(5px); }
+}
+.spec-card:focus-visible{ outline: 3px solid var(--color-accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce){
+  .spec-card, .spec-card *, .spec-card__head::before, .spec-card__head::after{ transition: none !important; }
+}

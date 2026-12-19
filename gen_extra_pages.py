@@ -145,7 +145,7 @@ def build_blog():
     <section class="bg-alt">
       <div class="container">
         <h2>Estructura definida (5 categorías, a llenar progresivamente)</h2>
-        <div class="card-grid">{cards}</div>
+        <div class="spec-grid" data-stagger>{cards}</div>
       </div>
     </section>
     """
@@ -208,19 +208,21 @@ def build_especialidades_index():
     crumbs = [("Inicio", "/"), ("Especialidades", None)]
     breadcrumb = breadcrumb_html(crumbs)
     cats = [
-        ("Podología Clínica", "/especialidades/podologia/", "Onicomicosis, uña encarnada, verrugas plantares, deformidades, pie geriátrico y pediátrico, callos, pie diabético y más.", "/assets/img/onicomicosis-card.svg"),
-        ("Clínica de Heridas", "/heridas-cronicas/", "Tratamiento avanzado de heridas crónicas y úlceras de difícil cierre.", "/assets/img/heridas-card.svg"),
-        ("Fisioterapia Especializada", "/fisioterapia/", "Rehabilitación del adulto mayor, manejo de dolor musculoesquelético, post-quirúrgica y de amputados, fascitis plantar.", "/assets/img/klaser-card.svg"),
-        ("Psicología Clínica", "/psicologia-clinica/", "Terapia individual, de pareja y familia: ansiedad, depresión, duelo y TDA.", "/assets/img/pie-diabetico-card.svg"),
-        ("Medicina General", "/medicina-general/", "Valoración médica general en coordinación con el equipo multidisciplinario.", "/assets/img/onicomicosis-card.svg"),
+     ("01","pie","Podología Clínica","/especialidades/podologia/","Onicomicosis, uña encarnada, verrugas plantares, deformidades, pie geriátrico y pediátrico, callos, pie de riesgo, ortopodología y más."),
+     ("02","heridas",'<strong>Enfermería: Clínica de Heridas y Pie Diabético</strong>',"/heridas-cronicas/","Tratamiento avanzado de heridas crónicas y úlceras de difícil cierre."),
+     ("03","fisio","Fisioterapia Especializada","/fisioterapia/","Rehabilitación de niños, adolescentes, adultos y adulto mayor. Manejo de dolor musculoesquelético, fascitis plantar, postoperatorios y amputados."),
+     ("04","psico","Psicología Clínica","/psicologia-clinica/","Terapia individual, de pareja y familia: ansiedad, depresión, duelo y trastorno por déficit atencional."),
+     ("05","medicina","Medicina General","/medicina-general/","Valoración médica general en coordinación con el equipo multidisciplinario."),
     ]
-    cards = "".join(
-        f'''<a class="service-card" href="{url}" data-animate>
-          <img src="{img}" alt="{nombre}" loading="lazy">
-          <div class="card-body"><h3>{nombre}</h3><p>{desc}</p></div>
+    def _card(n, _ic, nombre, url, desc):
+        return f'''<a class="spec-card" href="{url}">
+          <div class="spec-card__head" aria-hidden="true">
+            <span class="spec-card__num">{n}</span>
+            <span class="spec-card__brand">Clínica Angular</span>
+          </div>
+          <div class="spec-card__body"><h3>{nombre}</h3><p>{desc}</p><span class="spec-card__more">Ver especialidad <span aria-hidden="true">→</span></span></div>
         </a>'''
-        for nombre, url, desc, img in cats
-    )
+    cards = "".join(_card(*c) for c in cats)
     body_main = f"""
     <section style="padding-top:1.5rem;">
       <div class="container" data-animate>

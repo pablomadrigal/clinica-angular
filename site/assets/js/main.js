@@ -89,6 +89,16 @@ function initMotion() {
     );
   });
 
+  // Rejillas con entrada escalonada: cada tarjeta aparece tras la anterior
+  document.querySelectorAll("[data-stagger]").forEach(function (grid) {
+    gsap.fromTo(
+      grid.children,
+      { opacity: 0, y: 36, scale: 0.97 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.75, ease: "power3.out", stagger: 0.12,
+        clearProps: "transform", scrollTrigger: { trigger: grid, start: "top 85%", once: true } }
+    );
+  });
+
   document.querySelectorAll("[data-animate]").forEach(function (el) {
     gsap.fromTo(
       el,
