@@ -320,7 +320,7 @@ def closing_cta(key, h1, msg):
     return f"""
     <section class="brand-strip text-center" data-animate>
       <div class="container">
-        <h2>¿Avanzamos con tu valoración?</h2>
+        <h2>¿Avanzamos con su valoración?</h2>
         <div class="btn-row" style="justify-content:center;">
           <a class="btn btn-primary" style="background:#fff; color:var(--color-primary-dark);" href="/contactenos/?servicio={key}">Agendar cita</a>
           <a class="btn btn-whatsapp" href="{wa_link(msg)}" target="_blank" rel="noopener">WhatsApp: +506 8305-6444</a>

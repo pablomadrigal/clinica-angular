@@ -88,7 +88,7 @@ def build_instalaciones():
     cta = f"""
     <section class="brand-strip text-center" data-animate>
       <div class="container">
-        <h2>¿Querés conocer nuestras instalaciones en persona?</h2>
+        <h2>¿Quiere conocer nuestras instalaciones en persona?</h2>
         <div class="btn-row" style="justify-content:center;">
           <a class="btn btn-primary" style="background:#fff; color:var(--color-primary-dark);" href="/contactenos/">Agendar cita</a>
           <a class="btn btn-whatsapp" href="{wa_link('Hola, quisiera conocer las instalaciones de Clínica Angular.')}" target="_blank" rel="noopener">WhatsApp</a>
@@ -174,10 +174,10 @@ def build_tienda():
     <section style="padding-top:1.5rem;">
       <div class="container text-center" data-animate>
         <h1>Tienda Virtual</h1>
-        <p class="lead" style="margin:0 auto;">Esta sección está en construcción. Próximamente podrás encontrar aquí productos recomendados por nuestro equipo clínico.</p>
+        <p class="lead" style="margin:0 auto;">Esta sección está en construcción. Próximamente podrá encontrar aquí productos recomendados por nuestro equipo clínico.</p>
         <div class="callout" style="text-align:left; max-width:640px; margin:2rem auto 0;">
           <strong>Página reservada.</strong>
-          <p style="margin:.6rem 0 0;">La tienda virtual no existe todavía — esta ruta queda programada en la navegación del sitio, sin contenido ni funcionalidad de e-commerce hasta que se defina el catálogo de productos y la plataforma. Mientras tanto, para cualquier producto o insumo relacionado con tu tratamiento, escribinos directamente.</p>
+          <p style="margin:.6rem 0 0;">La tienda virtual no existe todavía — esta ruta queda programada en la navegación del sitio, sin contenido ni funcionalidad de e-commerce hasta que se defina el catálogo de productos y la plataforma. Mientras tanto, para cualquier producto o insumo relacionado con su tratamiento, escríbanos directamente.</p>
         </div>
         <div class="btn-row" style="justify-content:center; margin-top:2rem;">
           <a class="btn btn-whatsapp" href="https://wa.me/50683056444?text=Hola%2C%20quisiera%20consultar%20sobre%20productos." target="_blank" rel="noopener">Consultar por WhatsApp</a>
@@ -489,7 +489,7 @@ def build_dr_madrigal():
     cta = f"""
     <section class="brand-strip text-center" data-animate>
       <div class="container">
-        <h2>¿Querés una valoración con el Dr. Madrigal?</h2>
+        <h2>¿Quiere una valoración con el Dr. Madrigal?</h2>
         <div class="btn-row" style="justify-content:center;">
           <a class="btn btn-primary" style="background:#fff; color:var(--color-primary-dark);" href="/contactenos/">Agendar cita</a>
           <a class="btn btn-whatsapp" href="{wa_link('Hola, quisiera agendar una cita con el Dr. Madrigal.')}" target="_blank" rel="noopener">WhatsApp</a>
