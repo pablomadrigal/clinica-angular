@@ -9,11 +9,15 @@ renderizándolos con el mismo sistema de diseño que Inicio/Contacto.
 No se inventa contenido: todo el texto sale literal del docx. El único
 trabajo "creativo" es el formateo (listas, FAQ, callouts, referencias).
 """
-import re, json
+import os, re, json, sys
 import docx
 from gen_common import page, write_page, wa_link, DOMINIO, breadcrumb_html, breadcrumb_schema, ld_json
 
-DOC_PATH = "/root/.claude/uploads/553506c0-ee10-55a0-b9ae-493f4853ec76/9d6e72cd-Angular_Contenido_Web_Maestro_2.3rev.docx"
+# Documento maestro versionado en el repositorio. Cualquier cambio de texto
+# de estas páginas se hace primero aquí; luego se regenera el sitio.
+DOC_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fuentes", "Angular_Contenido_Web_Maestro.docx")
+if not os.path.exists(DOC_PATH):
+    sys.exit(f"Falta el documento maestro: {DOC_PATH}\nColóquelo en fuentes/ antes de regenerar las páginas.")
 d = docx.Document(DOC_PATH)
 PARAS = [(p.style.name, p.text.strip()) for p in d.paragraphs]
 
