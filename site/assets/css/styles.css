@@ -712,3 +712,7 @@ table.ref-table th, table.ref-table td{ text-align: left; padding: .6rem .8rem; 
 @media (prefers-reduced-motion: reduce){
   .spec-card, .spec-card *, .spec-card__head::before, .spec-card__head::after{ transition: none !important; }
 }
+
+/* Recuadro de alerta clínica (signos de alarma) */
+.callout-alert{ background: #FDECEA; border-left-color: var(--color-error); }
+.callout-alert strong{ color: var(--color-error); }
